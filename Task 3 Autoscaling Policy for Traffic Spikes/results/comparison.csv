@@ -1,0 +1,5 @@
+policy,overloaded_minutes,overflow_pct,cost_inr,instance_hours,scale_out_actions,scale_in_actions,max_in_service
+baseline-current,107,2.3369,11825.24,2111.7,23,99,30
+candidate-reactive-fast,34,0.4341,9550.33,1705.4,433,588,48
+candidate-warm-pool,30,0.3023,12660.48,1732.8,187,536,48
+policy-final-scheduled,4,0.0002,9864.03,1761.4,212,503,48

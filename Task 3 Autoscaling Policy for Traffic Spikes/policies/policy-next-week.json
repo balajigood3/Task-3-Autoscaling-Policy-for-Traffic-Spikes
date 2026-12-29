@@ -1,0 +1,51 @@
+{
+  "name": "policy-next-week-scheduled",
+  "description": "Test policy; simulator settings are explicit and reproducible.",
+  "min_instances": 2,
+  "max_instances": 48,
+  "target_tracking": {
+    "target_utilisation_pct": 90,
+    "metric_window_min": 2,
+    "scale_out_cooldown_min": 0,
+    "scale_in_cooldown_min": 10
+  },
+  "step_scaling": [
+    {
+      "when_utilisation_above_pct": 95,
+      "add_instances": 8
+    }
+  ],
+  "warm_pool_size": 0,
+  "scheduled_actions": [
+    {
+      "name": "N1 Sufi music night",
+      "start_utc": "2026-11-17T06:06Z",
+      "end_utc": "2026-11-17T08:00Z",
+      "min_instances": 20
+    },
+    {
+      "name": "N2 Comedy festival weekend pass",
+      "start_utc": "2026-11-18T05:36Z",
+      "end_utc": "2026-11-18T07:30Z",
+      "min_instances": 34
+    },
+    {
+      "name": "N3 Cricket league season ticket",
+      "start_utc": "2026-11-18T18:06Z",
+      "end_utc": "2026-11-18T20:00Z",
+      "min_instances": 34
+    },
+    {
+      "name": "N5 Arena concert tour, extra sh",
+      "start_utc": "2026-11-21T05:06Z",
+      "end_utc": "2026-11-21T07:00Z",
+      "min_instances": 46
+    },
+    {
+      "name": "N6 Dance drama festival",
+      "start_utc": "2026-11-22T10:06Z",
+      "end_utc": "2026-11-22T12:00Z",
+      "min_instances": 20
+    }
+  ]
+}

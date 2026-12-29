@@ -1,0 +1,20 @@
+{
+  "name": "candidate-reactive-fast",
+  "description": "Test policy; simulator settings are explicit and reproducible.",
+  "min_instances": 2,
+  "max_instances": 48,
+  "target_tracking": {
+    "target_utilisation_pct": 75,
+    "metric_window_min": 1,
+    "scale_out_cooldown_min": 0,
+    "scale_in_cooldown_min": 10
+  },
+  "step_scaling": [
+    {
+      "when_utilisation_above_pct": 90,
+      "add_instances": 12
+    }
+  ],
+  "warm_pool_size": 0,
+  "scheduled_actions": []
+}

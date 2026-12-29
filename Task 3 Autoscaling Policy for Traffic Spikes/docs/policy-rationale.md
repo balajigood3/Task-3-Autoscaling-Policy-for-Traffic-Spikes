@@ -1,0 +1,3 @@
+# Final policy rationale
+
+Known ticket launches are predictable and exhibit pre-sale refresh demand. Scheduled minimums therefore handle the predictable burst before the one-minute-late metrics can react. Reactive tracking remains enabled for residual/unplanned load. A 90% target is used for tracking, but hard scheduled minima are calculated against rated per-instance capacity to respect the 48-instance quota for the historic P4 peak.

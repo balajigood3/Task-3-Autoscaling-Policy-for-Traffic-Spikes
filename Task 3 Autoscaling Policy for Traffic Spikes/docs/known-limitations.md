@@ -1,0 +1,3 @@
+# Known limitations
+
+The kit does not contain next-week observed traffic, so the next-week policy cannot be honestly simulator-validated here. The model assumes homogeneous instances, fixed 1,200 RPM capacity, deterministic boot times and no AZ-specific impairment. The historical final policy still has four overloaded minutes. The slow-start stress case exceeds the overload target. Real-cloud load testing and readiness telemetry are mandatory before production use.

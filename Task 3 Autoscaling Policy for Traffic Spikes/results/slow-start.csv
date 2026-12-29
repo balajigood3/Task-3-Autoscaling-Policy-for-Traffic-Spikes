@@ -1,0 +1,2 @@
+scenario,overloaded_minutes,overflow_pct,cost_inr,instance_hours,max_in_service
+Cold boot doubled from 4 to 8 minutes (warm boot 1 to 2); final historical policy replay,12,0.0099,9765.37,1743.8,48

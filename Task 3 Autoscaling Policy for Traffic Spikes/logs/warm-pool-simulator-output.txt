@@ -1,0 +1,16 @@
+policy                       candidate-warm-pool
+minutes                      20160
+first_minute_utc             2026-11-02T00:00Z
+total_requests               50933364
+overloaded_minutes           30
+longest_overload_streak_min  6
+overflow_requests            153966
+overflow_pct                 0.3023
+instance_hours               1732.8
+warm_pool_hours              2688.0
+cost_inr                     12660.48
+scale_out_actions            187
+scale_in_actions             536
+max_in_service               48
+min_in_service               2
+avg_utilisation_pct          48.2

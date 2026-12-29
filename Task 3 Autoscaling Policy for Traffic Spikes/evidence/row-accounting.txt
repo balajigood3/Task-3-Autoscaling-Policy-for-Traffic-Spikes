@@ -1,0 +1,7 @@
+Raw rows = 20,176
+Duplicate rows removed = 60
+Invalid negative rows removed = 12
+Missing timestamps filled = 44
+Invalid readings filled = 12
+Final rows = 20,176 - 60 - 12 + 44 + 12 = 20,160
+Crawler interval overwritten in place = 21 observations (not additional rows)

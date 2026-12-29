@@ -1,0 +1,69 @@
+{
+  "name": "policy-final-scheduled",
+  "description": "Test policy; simulator settings are explicit and reproducible.",
+  "min_instances": 2,
+  "max_instances": 48,
+  "target_tracking": {
+    "target_utilisation_pct": 90,
+    "metric_window_min": 2,
+    "scale_out_cooldown_min": 0,
+    "scale_in_cooldown_min": 10
+  },
+  "step_scaling": [
+    {
+      "when_utilisation_above_pct": 95,
+      "add_instances": 8
+    }
+  ],
+  "warm_pool_size": 0,
+  "scheduled_actions": [
+    {
+      "name": "P1 Stand-up comedy tour, 6 citi",
+      "start_utc": "2026-11-03T06:06Z",
+      "end_utc": "2026-11-03T08:00Z",
+      "min_instances": 16
+    },
+    {
+      "name": "P2 Marathi theatre season pass",
+      "start_utc": "2026-11-05T12:06Z",
+      "end_utc": "2026-11-05T14:00Z",
+      "min_instances": 9
+    },
+    {
+      "name": "P3 Indie music festival, early-",
+      "start_utc": "2026-11-07T05:06Z",
+      "end_utc": "2026-11-07T07:00Z",
+      "min_instances": 28
+    },
+    {
+      "name": "P4 Arena concert tour, 4 cities",
+      "start_utc": "2026-11-08T05:06Z",
+      "end_utc": "2026-11-08T07:00Z",
+      "min_instances": 44
+    },
+    {
+      "name": "P5 Kabaddi league playoffs",
+      "start_utc": "2026-11-10T13:06Z",
+      "end_utc": "2026-11-10T15:00Z",
+      "min_instances": 18
+    },
+    {
+      "name": "P6 Children's theatre weekend",
+      "start_utc": "2026-11-12T06:06Z",
+      "end_utc": "2026-11-12T08:00Z",
+      "min_instances": 9
+    },
+    {
+      "name": "P7 Club cricket final",
+      "start_utc": "2026-11-13T11:36Z",
+      "end_utc": "2026-11-13T13:30Z",
+      "min_instances": 30
+    },
+    {
+      "name": "P8 Food and music carnival",
+      "start_utc": "2026-11-14T04:06Z",
+      "end_utc": "2026-11-14T06:00Z",
+      "min_instances": 17
+    }
+  ]
+}

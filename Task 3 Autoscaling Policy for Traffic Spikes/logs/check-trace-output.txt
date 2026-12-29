@@ -1,0 +1,8 @@
+PASS  T1  header is exactly minute_utc,requests
+PASS  T2  20160 rows, one per minute, in order, all UTC
+PASS  T3  every requests value is a whole number >= 0
+PASS  T4  42 spot checks match the raw export
+PASS  T5  all 15 missing or unknown stretches are filled with plausible values
+PASS  T6  no unexplained night-time spikes
+PASS  T7  total requests 50,933,364 is within 0.3% of the expected total
+RESULT: 7 checks, 7 PASS, 0 FAIL

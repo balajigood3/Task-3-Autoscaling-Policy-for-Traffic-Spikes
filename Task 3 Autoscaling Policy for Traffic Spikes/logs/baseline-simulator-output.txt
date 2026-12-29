@@ -1,0 +1,16 @@
+policy                       baseline-current
+minutes                      20160
+first_minute_utc             2026-11-02T00:00Z
+total_requests               50933364
+overloaded_minutes           107
+longest_overload_streak_min  25
+overflow_requests            1190252
+overflow_pct                 2.3369
+instance_hours               2111.7
+warm_pool_hours              0.0
+cost_inr                     11825.24
+scale_out_actions            23
+scale_in_actions             99
+max_in_service               30
+min_in_service               6
+avg_utilisation_pct          31.5
